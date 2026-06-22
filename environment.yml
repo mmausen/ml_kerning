@@ -1,0 +1,23 @@
+name: ml_kerning
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - pillow
+  - pandas
+  - pyarrow
+  - tqdm
+  - matplotlib
+  - pytorch
+  - pytorch-cuda=12.1
+  - torchvision
+  - pip:
+      - fonttools
+      - freetype-py
+      - huggingface_hub
+      - gradio
